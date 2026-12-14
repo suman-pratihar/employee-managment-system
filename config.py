@@ -1,0 +1,5 @@
+DB_HOST="localhost"
+DB_PORT="5432"
+DB_NAME="company"
+DB_USER="postgres"
+DB_PASSWORD="Suman2005@#"
